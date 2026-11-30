@@ -1,18 +1,11 @@
 export default {
   global: {
-    Name: 'Nombre del recurso educativo',
-    Description: 'Descripción del RED',
-    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.svg',
+    Name: 'Fundamentos para la recolección de especímenes',
+    Description:
+      'El componente aborda los fundamentos y procedimientos para identificar, muestrear, recolectar, georreferenciar, manipular, preservar, transportar y documentar especímenes biológicos, aplicando criterios de representatividad, trazabilidad, bioseguridad, normativa ambiental y seguridad y salud en el trabajo.',
+    imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
     imagenesDecorativasBanner: [
-      {
-        clases: ['banner-principal-decorativo-1', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-1.svg',
-      },
-      {
-        clases: ['banner-principal-decorativo-2', 'd-none', 'd-lg-block'],
-        imagen: '@/assets/curso/portada/banner-principal-decorativo-2.svg',
-      },
     ],
   },
   menuPrincipal: {
@@ -31,40 +24,120 @@ export default {
       {
         nombreRuta: 'tema1',
         numero: '1',
-        titulo: 'Tema 1',
+        titulo: 'Especímenes biológicos',
         desarrolloContenidos: true,
         subMenu: [
           {
             numero: '1.1',
-            titulo: 'Subtema 1',
+            titulo: 'Concepto',
             hash: 't_1_1',
+          },
+          {
+            numero: '1.2',
+            titulo: 'Tipos y características de especímenes biológicos',
+            hash: 't_1_2',
+          },
+          {
+            numero: '1.3',
+            titulo: 'Hábitat',
+            hash: 't_1_3',
           },
         ],
       },
-
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Tema 2',
+        titulo: 'Sistema de información geográfica y georeferenciación',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '2.1',
+            titulo: 'Concepto',
+            hash: 't_2_1',
+          },
+          {
+            numero: '2.2',
+            titulo: 'Componente',
+            hash: 't_2_2',
+          },
+          {
+            numero: '2.3',
+            titulo: 'Georeferenciación',
+            hash: 't_2_3',
+          },
+        ],
       },
       {
         nombreRuta: 'tema3',
         numero: '3',
-        titulo: 'Tema 3',
+        titulo: 'Recolección y manipulación de especímenes',
         desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '3.1',
+            titulo: 'Técnicas de recolección',
+            hash: 't_3_1',
+          },
+          {
+            numero: '3.2',
+            titulo: 'Manipulación de especímenes',
+            hash: 't_3_2',
+          },
+          {
+            numero: '3.3',
+            titulo: 'Muestreo biológico',
+            hash: 't_3_3',
+          },
+          {
+            numero: '3.4',
+            titulo: 'Tipos de muestreo biológico',
+            hash: 't_3_4',
+          },
+          {
+            numero: '3.5',
+            titulo: 'Criterios de representatividad del muestreo',
+            hash: 't_3_5',
+          },
+          {
+            numero: '3.6',
+            titulo: 'Técnicas de planeación del muestreo',
+            hash: 't_3_6',
+          },
+          {
+            numero: '3.7',
+            titulo: 'Materiales e insumos de colecta',
+            hash: 't_3_7',
+          },
+          {
+            numero: '3.8',
+            titulo: 'Equipos y herramientas de colecta',
+            hash: 't_3_8',
+          },
+        ],
       },
       {
         nombreRuta: 'tema4',
         numero: '4',
-        titulo: 'Tema 4',
+        titulo: 'Normatividad ambiental y de seguridad y salud en el trabajo',
         desarrolloContenidos: true,
-      },
-      {
-        nombreRuta: 'tema5',
-        numero: '5',
-        titulo: 'Tema 5',
-        desarrolloContenidos: true,
+        subMenu: [
+          {
+            numero: '4.1',
+            titulo: 'Normativa ambiental',
+            hash: 't_4_1',
+          },
+          {
+            numero: '4.2',
+            titulo: 'Gestión de seguridad y salud en el trabajo',
+            hash: 't_4_2',
+          },
+          {
+            numero: '4.3',
+            titulo:
+              'Modelo integrado de seguridad durante la recolección de especímenes biológicos',
+            hash: 't_4_3',
+          },
+        ],
       },
     ],
     subMenu: [

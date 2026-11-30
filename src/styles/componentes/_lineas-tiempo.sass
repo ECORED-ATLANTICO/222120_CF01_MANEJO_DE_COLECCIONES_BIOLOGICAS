@@ -548,6 +548,11 @@
       .linea-tiempo-d__item__number
         background-color: $color-secundario
         color: textColor($color-secundario)
+  &.color-secundario-vc
+    .linea-tiempo-d__item--selected
+      .linea-tiempo-d__item__number
+        background-color: $color-secundario-vc
+        color: textColor($color-secundario-vc)
   &.color-acento-contenido
     .linea-tiempo-d__item--selected
       .linea-tiempo-d__item__number
@@ -577,7 +582,7 @@
     position: relative
     padding: 25px 0
     &__header
-      margin-bottom: .5em
+      margin-bottom: 0.5em
       width: 25%
       padding-right: 30px
       text-align: right
@@ -617,9 +622,16 @@
           padding: 0
 
   &.color-primario
+    .linea-tiempo-e__item
+      padding: 10px
     .linea-tiempo-e__item__header
+      width: 5%
       &:before
-        border-color: $color-primario
+        top: 5px
+        right: -11px
+        border-color: $color-primario-vo
+    .linea-tiempo-e__item__body
+      width: 95%
   &.color-secundario
     .linea-tiempo-e__item__header
       &:before
