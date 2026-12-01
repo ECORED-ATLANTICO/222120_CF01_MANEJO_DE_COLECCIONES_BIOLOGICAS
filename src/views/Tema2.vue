@@ -100,7 +100,7 @@
 
     .row.justify-content-center.align-items-stretch.mb-5
       .col-12.col-lg-10.mb-5
-        .tarjeta.color-primario-vc.py-4.px-5.mb-0.h-100.w-100.d-flex.align-items-center
+        .tarjeta.tarjeta--fondo-img-01.py-4.px-5.mb-0.h-100.w-100.d-flex.align-items-center
           .row.justify-content-center.align-items-center.mb-0
             .col-2.col-lg-1.mb-4.py-0.px-1.mb-lg-0.d-none.d-lg-block(data-aos="fade-right")
               figure

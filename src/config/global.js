@@ -5,8 +5,7 @@ export default {
       'El componente aborda los fundamentos y procedimientos para identificar, muestrear, recolectar, georreferenciar, manipular, preservar, transportar y documentar especímenes biológicos, aplicando criterios de representatividad, trazabilidad, bioseguridad, normativa ambiental y seguridad y salud en el trabajo.',
     imagenBannerPrincipal: '@/assets/curso/portada/banner-principal.png',
     fondoBannerPrincipal: '@/assets/curso/portada/fondo-banner-principal.png',
-    imagenesDecorativasBanner: [
-    ],
+    imagenesDecorativasBanner: [],
   },
   menuPrincipal: {
     menu: [
@@ -182,14 +181,186 @@ export default {
   },
   glosario: [
     {
-      termino: 'Término',
-      significado: 'Definición',
+      termino: 'Biodiversidad',
+      significado:
+        'Variedad de organismos, ecosistemas y relaciones biológicas presentes en un territorio.',
+    },
+    {
+      termino: 'Bioseguridad',
+      significado:
+        'Medidas para prevenir riesgos biológicos durante la manipulación de organismos y muestras.',
+    },
+    {
+      termino: 'Colección biológica',
+      significado:
+        'Conjunto organizado de especímenes conservados con información asociada para fines científicos.',
+    },
+    {
+      termino: 'Conservación',
+      significado:
+        'Acciones destinadas a mantener la integridad y características de un espécimen.',
+    },
+    {
+      termino: 'Contaminación cruzada',
+      significado:
+        'Transferencia no deseada de material biológico entre muestras, instrumentos u organismos.',
+    },
+    {
+      termino: 'Coordenadas geográficas',
+      significado:
+        'Valores que permiten determinar la ubicación de un punto sobre la superficie terrestre.',
+    },
+    {
+      termino: 'Espécimen biológico',
+      significado:
+        'Organismo silvestre vivo o muerto, o cualquiera de sus productos, partes o derivados.',
+    },
+    {
+      termino: 'Esfuerzo de muestreo',
+      significado:
+        'Cantidad de trabajo aplicada para obtener información mediante un muestreo biológico.',
+    },
+    {
+      termino: 'Georreferenciación',
+      significado:
+        'Asignación de una ubicación espacial mediante coordenadas geográficas.',
+    },
+    {
+      termino: 'Hábitat',
+      significado:
+        'Lugar y condiciones ambientales donde vive y se desarrolla un organismo.',
+    },
+    {
+      termino: 'Información asociada',
+      significado:
+        'Datos relacionados con la identificación, ubicación y características del espécimen recolectado.',
+    },
+    {
+      termino: 'Inspección',
+      significado:
+        'Revisión sistemática de equipos, muestras, sitios o procedimientos según criterios establecidos.',
+    },
+    {
+      termino: 'Muestra biológica',
+      significado:
+        'Material obtenido de un organismo o ambiente para estudio, análisis o conservación.',
+    },
+    {
+      termino: 'Muestreo biológico',
+      significado:
+        'Proceso planificado para obtener información representativa de organismos o muestras.',
+    },
+    {
+      termino: 'Muestreo invasivo',
+      significado:
+        'Procedimiento que requiere manipulación directa del organismo para obtener una muestra.',
+    },
+    {
+      termino: 'Muestreo no invasivo',
+      significado:
+        'Obtención de material biológico sin manipular directamente al organismo.',
+    },
+    {
+      termino: 'Permiso de recolección',
+      significado:
+        'Autorización requerida para determinadas actividades de recolección de especímenes silvestres.',
+    },
+    {
+      termino: 'Preservación',
+      significado:
+        'Aplicación de procedimientos para evitar o retardar el deterioro de una muestra.',
+    },
+    {
+      termino: 'Preservante',
+      significado:
+        'Sustancia utilizada para conservar determinadas características de una muestra biológica.',
+    },
+    {
+      termino: 'Representatividad',
+      significado:
+        'Correspondencia entre la muestra obtenida y las características del universo estudiado.',
+    },
+    {
+      termino: 'SIG',
+      significado:
+        'Sistema para gestionar, analizar y representar información relacionada con ubicaciones geográficas.',
+    },
+    {
+      termino: 'SST',
+      significado:
+        'Conjunto de acciones destinadas a prevenir riesgos derivados de las actividades laborales.',
+    },
+    {
+      termino: 'Técnica de recolección',
+      significado:
+        'Método utilizado para obtener organismos o muestras según el objetivo del proyecto.',
+    },
+    {
+      termino: 'Trazabilidad',
+      significado:
+        'Capacidad de relacionar un espécimen con su origen, información, procesamiento y destino.',
+    },
+    {
+      termino: 'Unidad de muestreo',
+      significado:
+        'Elemento sobre el cual se realiza una observación, medición o recolección.',
     },
   ],
   referencias: [
     {
-      referencia: 'REF',
-      link: 'LINK',
+      referencia:
+        'Autoridad Nacional de Licencias Ambientales. (s. f.). Requisitos del trámite: Permiso de estudio para la recolección de especímenes de especies silvestres de la diversidad biológica con fines de elaboración de estudios ambientales.',
+      link: 'https://centromonitoreo.anla.gov.co/tramites-y-servicios/permisos-tramites-ambientales/pe-reef-estudios-ambientales/requisitos-del-tramite-pe-reea',
+    },
+    {
+      referencia:
+        'Carreño, M. F., Castaño Rivera, A., Castiblanco, H. D., Lozano Flórez, J., Tobón, J. C., Cifuentes Acevedo, S., Gómez Rangel, S. Y., & Reyes-Amaya, N. (2026). Manual para la toma de muestras biológicas en mamíferos silvestres con fines de investigación y vigilancia de patógenos virales por laboratorio. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt & Instituto Nacional de Salud.',
+      link: '',
+    },
+    {
+      referencia:
+        'Gonzalez, M. A., & Arenas-Castro, H. (Eds.). (2017). Recolección de tejidos biológicos para análisis genéticos. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Ambiente y Desarrollo Sostenible. (2013). Decreto 1376 de 2013, por el cual se reglamenta el permiso de recolección de especímenes de especies silvestres de la diversidad biológica con fines de investigación científica no comercial.',
+      link: '',
+    },
+    {
+      referencia:
+        'Ministerio de Ambiente y Desarrollo Sostenible. (2024, 6 de febrero). Resolución 0126 de 2024. Por la cual se establece el listado oficial de las especies silvestres amenazadas de la diversidad biológica colombiana continental y marino-costera.',
+      link: 'https://www.minambiente.gov.co/wp-content/uploads/2024/02/Resolucion-0126-de-2024.pdf',
+    },
+    {
+      referencia:
+        'Muñoz García, C. I., Rendón Franco, E., López Díaz, O., Ruiz Romero, R. A., Aréchiga Ceballos, N., Villanueva García, C., Rodas-Martínez, A. Z., Valle Lira, C., Trillanes, C., & Arellano Aguilar, O. (2017). Colecta y conservación de muestras de fauna silvestre en condiciones de campo. Universidad Autónoma Metropolitana, Unidad Xochimilco.',
+      link: '',
+    },
+    {
+      referencia:
+        'Policía Nacional de Colombia. (2021). Toma de muestras biológicas de especies silvestres con fines de identificación (2DC-GU-0053). Policía Nacional de Colombia.',
+      link: '',
+    },
+    {
+      referencia:
+        'Presidencia de la República de Colombia. (2013, 27 de diciembre). Decreto 3016 de 2013. Por el cual se reglamenta el permiso de estudio para la recolección de especímenes de especies silvestres de la diversidad biológica con fines de elaboración de estudios ambientales.',
+      link: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=59154',
+    },
+    {
+      referencia:
+        'Sistema de Información sobre Biodiversidad de Colombia. (s. f.). Estándar <em>Darwin Core</em>.',
+      link: 'https://biodiversidad.co/elementos-darwin-core',
+    },
+    {
+      referencia:
+        'Soto-Calderón, I. D., Salazar-Meneses, M. F., Maldonado, A. M., Mendoza, A. P., Del Valle-Useche, C. M., & Ussa-Pérez, D. A. (Eds.). (2023). Guía para la colecta de muestras biológicas de especies silvestres para análisis genéticos (versión 1.0). Universidad de Antioquia.',
+      link: 'https://www.entropika.org/_files/ugd/beb95d_82c3f05cb21a465b8e0f5e7656b4a04d.pdf',
+    },
+    {
+      referencia:
+        'Villarreal, H., Álvarez, M., Córdoba-Córdoba, S., Escobar, F., Fagua, G., Gast, F., Mendoza-Cifuentes, H., Ospina, M., & Umaña, A. M. (2004). Manual de métodos para el desarrollo de inventarios de biodiversidad. Instituto de Investigación de Recursos Biológicos Alexander von Humboldt.',
+      link: 'https://www.zin.ru/animalia/coleoptera/pdf/villareal_et_al_2004.pdf',
     },
   ],
   creditos: [
@@ -213,18 +384,28 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Diana Zuleyi Cruz Gonzáles',
+          cargo: 'Instructora G20',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
-          centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+          nombre: 'Margarita Inés Viloria Villegas',
+          cargo: 'Profesional G04',
+          centro: 'Centro Biotecnológico del Caribe - Regional Cesar',
         },
         {
-          nombre: 'Nombre responsable',
-          cargo: 'Nombre del rol',
+          nombre: 'Jhon Cesar Neita',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Daniel Jara Hurtado',
+          cargo: 'Curador',
+          centro: 'Instituto Alexander Von Humboldt',
+        },
+        {
+          nombre: 'Jair Coll Gallardo',
+          cargo: 'Evaluador instruccional',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
       ],
@@ -233,12 +414,12 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Nombre responsable',
+          nombre: 'Carmen Alicia Martinez Torres',
           cargo: 'Diseñador de contenidos',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Nombre responsable',
+          nombre: 'Alexander Donado Molinares',
           cargo: 'Desarrollador <i>full stack</i>',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
@@ -263,17 +444,17 @@ export default {
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Laura Daniela Burgos Rueda',
+          nombre: 'Karine Isabel Ospino Fritz',
           cargo: 'Evaluador de contenidos inclusivos y accesibles',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Jonathan Adié Villafañe',
+          nombre: 'Laura Daniela Burgos Rueda',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
         {
-          nombre: 'Karine Isabel Ospino Fritz',
+          nombre: 'Luis Gabriel Urueta Álvarez',
           cargo: 'Validador y vinculador de recursos educativos digitales',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
         },
