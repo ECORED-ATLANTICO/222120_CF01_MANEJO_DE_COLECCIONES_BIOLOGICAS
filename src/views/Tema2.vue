@@ -112,8 +112,8 @@
           h5 Figura 2.
           |    Mapa de distribución de especímenes
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema2/img_8.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema2/img_9.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema2/img_8.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un mapa de distribución de especímenes biológicos que permite visualizar su ubicación geográfica en un territorio determinado. Mediante puntos de diferentes colores, representa registros asociados a distintos grupos de organismos y su relación con las características del paisaje. A la derecha, incluye una leyenda que facilita la interpretación de la información y un recuadro con datos de referencia de un espécimen. En conjunto, ilustra cómo los Sistemas de Información Geográfica contribuyen a organizar, representar y analizar información relacionada con la biodiversidad.").mb-0
+          img(src='@/assets/curso/tema2/img_9.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un mapa de distribución de especímenes biológicos que permite visualizar su ubicación geográfica en un territorio determinado. Mediante puntos de diferentes colores, representa registros asociados a distintos grupos de organismos y su relación con las características del paisaje. A la derecha, incluye una leyenda que facilita la interpretación de la información y un recuadro con datos de referencia de un espécimen. En conjunto, ilustra cómo los Sistemas de Información Geográfica contribuyen a organizar, representar y analizar información relacionada con la biodiversidad.").mb-0
 
     .bg_img_3.mb-3
 

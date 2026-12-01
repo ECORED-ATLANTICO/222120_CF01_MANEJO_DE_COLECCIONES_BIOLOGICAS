@@ -320,8 +320,8 @@
           h5 Figura 1.
           |    Relación entre espécimen, habitad e información asociada
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema1/img_25.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema1/img_26.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema1/img_25.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica. ").mb-0
+          img(src='@/assets/curso/tema1/img_26.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica. ").mb-0
 </template>
 
 <script>

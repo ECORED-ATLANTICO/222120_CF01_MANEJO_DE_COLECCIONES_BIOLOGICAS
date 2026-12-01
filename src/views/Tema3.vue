@@ -84,8 +84,8 @@
           h5 Figura 3.
           |    Principales técnicas de recolección según grupo biológico
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema3/img_6.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema3/img_7.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema3/img_6.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta una clasificación de los principales métodos utilizados para observar, capturar y recolectar especímenes biológicos, organizados según las características de diferentes grupos de organismos. Mediante ilustraciones, nombres y breves descripciones, permite reconocer las herramientas y los procedimientos empleados en actividades de muestreo e investigación científica. Su diseño facilita la comparación visual de las técnicas y destaca la importancia de seleccionar métodos apropiados para cada grupo biológico, considerando las condiciones del entorno, la seguridad y los objetivos de la recolección.").mb-0
+          img(src='@/assets/curso/tema3/img_7.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta una clasificación de los principales métodos utilizados para observar, capturar y recolectar especímenes biológicos, organizados según las características de diferentes grupos de organismos. Mediante ilustraciones, nombres y breves descripciones, permite reconocer las herramientas y los procedimientos empleados en actividades de muestreo e investigación científica. Su diseño facilita la comparación visual de las técnicas y destaca la importancia de seleccionar métodos apropiados para cada grupo biológico, considerando las condiciones del entorno, la seguridad y los objetivos de la recolección.").mb-0
       .col-12.col-lg-10.mb-0
         .cajon.color-acento-contenido.py-3.px-4(data-aos="fade-right")
           p.mb-0 En todos los casos, la técnica debe seleccionarse buscando minimizar el impacto sobre las especies y los ecosistemas.
@@ -531,8 +531,8 @@
           h5 Figura 4.
           |    Ciclo de planeación del muestreo biológico
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema3/img_37.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema3/img_38.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema3/img_37.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema circular que ilustra el proceso de planeación y desarrollo del muestreo biológico mediante nueve etapas organizadas secuencialmente. Cada una incorpora un número, una ilustración y orientaciones que facilitan la comprensión de las actividades necesarias para obtener información confiable sobre la biodiversidad. Las flechas muestran la relación entre las etapas y su carácter continuo. En conjunto, destaca la importancia de organizar, ejecutar y verificar los procedimientos de muestreo para garantizar la calidad, representatividad y utilidad científica de los resultados obtenidos.").mb-0
+          img(src='@/assets/curso/tema3/img_38.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema circular que ilustra el proceso de planeación y desarrollo del muestreo biológico mediante nueve etapas organizadas secuencialmente. Cada una incorpora un número, una ilustración y orientaciones que facilitan la comprensión de las actividades necesarias para obtener información confiable sobre la biodiversidad. Las flechas muestran la relación entre las etapas y su carácter continuo. En conjunto, destaca la importancia de organizar, ejecutar y verificar los procedimientos de muestreo para garantizar la calidad, representatividad y utilidad científica de los resultados obtenidos.").mb-0
 
     Separador
 
@@ -590,8 +590,8 @@
           h5 Figura 5.
           |    Ficha técnica de insumos de colecta
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema3/img_43.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema3/img_44.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema3/img_43.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta una tabla organizada en dos columnas que permite identificar y consultar información relacionada con el manejo de preservantes e insumos utilizados en la recolección de especímenes biológicos. Su estructura incorpora diez apartados, acompañados de íconos de diferentes colores que facilitan su reconocimiento visual. Cada fila relaciona un campo de consulta con información descriptiva y ejemplos prácticos. En conjunto, la figura facilita la organización de datos técnicos y promueve el uso adecuado, seguro y responsable de estos elementos durante las actividades de muestreo biológico.").mb-0
+          img(src='@/assets/curso/tema3/img_44.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta una tabla organizada en dos columnas que permite identificar y consultar información relacionada con el manejo de preservantes e insumos utilizados en la recolección de especímenes biológicos. Su estructura incorpora diez apartados, acompañados de íconos de diferentes colores que facilitan su reconocimiento visual. Cada fila relaciona un campo de consulta con información descriptiva y ejemplos prácticos. En conjunto, la figura facilita la organización de datos técnicos y promueve el uso adecuado, seguro y responsable de estos elementos durante las actividades de muestreo biológico.").mb-0
 
     Separador
 

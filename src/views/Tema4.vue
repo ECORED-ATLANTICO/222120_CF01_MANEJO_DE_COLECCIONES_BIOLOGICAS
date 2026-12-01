@@ -171,8 +171,8 @@
           h5 Figura 6.
           |    Riesgos y medidas preventivas durante la manipulación
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema4/img_16.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema4/img_17.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema4/img_16.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta una tabla informativa organizada en columnas y filas que relaciona diferentes situaciones de riesgo con las medidas preventivas aplicables durante la recolección de especímenes biológicos. Su diseño incorpora íconos ilustrativos, colores diferenciados y textos explicativos que facilitan la identificación visual de cada elemento. La información se distribuye de manera ordenada para favorecer la comprensión de las condiciones de seguridad que deben considerarse durante el trabajo de campo y la manipulación de muestras, promoviendo prácticas responsables que contribuyan a prevenir accidentes y proteger al personal.").mb-0
+          img(src='@/assets/curso/tema4/img_17.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta una tabla informativa organizada en columnas y filas que relaciona diferentes situaciones de riesgo con las medidas preventivas aplicables durante la recolección de especímenes biológicos. Su diseño incorpora íconos ilustrativos, colores diferenciados y textos explicativos que facilitan la identificación visual de cada elemento. La información se distribuye de manera ordenada para favorecer la comprensión de las condiciones de seguridad que deben considerarse durante el trabajo de campo y la manipulación de muestras, promoviendo prácticas responsables que contribuyan a prevenir accidentes y proteger al personal.").mb-0
 
     Separador
 
@@ -200,8 +200,8 @@
           h5 Figura 7.
           |    Modelo integrado de seguridad durante la recolección
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema4/img_20.svg', class="img-fluid d-none d-lg-block").mb-0
-          img(src='@/assets/curso/tema4/img_21.svg', class="img-fluid d-block d-lg-none").mb-0
+          img(src='@/assets/curso/tema4/img_20.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica.").mb-0
+          img(src='@/assets/curso/tema4/img_21.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica.").mb-0
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-10.mb-5(data-aos="zoom-in-right")
