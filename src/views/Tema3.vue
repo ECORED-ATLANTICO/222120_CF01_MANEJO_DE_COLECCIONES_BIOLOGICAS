@@ -270,7 +270,7 @@
             p.mb-3 Seleccionar unidades o puntos de muestreo al azar, de manera que todos tengan la misma probabilidad de ser elegidos dentro del área definida.
             p.mb-3
               strong Ejemplo de aplicación:
-              |  Seleccionar aleatoriamente diez puntos para estudiar la diversidad de insectos en una zona de bosque seco tropical.
+              |  seleccionar aleatoriamente diez puntos para estudiar la diversidad de insectos en una zona de bosque seco tropical.
           .col-12.col-lg-6.order-1.order-lg-2.mb-5.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/img_27.png", class="img-fluid")
@@ -280,7 +280,7 @@
             p.mb-3 Distribuir las unidades de muestreo siguiendo intervalos o distancias regulares, a partir de un punto inicial establecido.
             p.mb-3
               strong Ejemplo de aplicación:
-              |  Ubicar estaciones de observación de aves cada 200 metros a lo largo de un recorrido previamente definido.
+              |  ubicar estaciones de observación de aves cada 200 metros a lo largo de un recorrido previamente definido.
           .col-12.col-lg-6.order-1.order-lg-2.mb-5.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/img_28.png", class="img-fluid")
@@ -290,7 +290,7 @@
             p.mb-3 Dividir el área de estudio en sectores con características ambientales diferenciadas y seleccionar unidades de muestreo dentro de cada uno.
             p.mb-3
               strong Ejemplo de aplicación:
-              |  Establecer parcelas de vegetación en sectores de bosque, pastizal y matorral para comparar su diversidad.
+              |  establecer parcelas de vegetación en sectores de bosque, pastizal y matorral para comparar su diversidad.
           .col-12.col-lg-6.order-1.order-lg-2.mb-5.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/img_29.png", class="img-fluid")
@@ -300,7 +300,7 @@
             p.mb-3 Seleccionar sitios específicos según criterios ecológicos, presencia probable de organismos o necesidades particulares del estudio.
             p.mb-3
               strong Ejemplo de aplicación:
-              |  Examinar sectores de un humedal donde se ha registrado previamente la presencia de una especie de anfibio de interés.
+              |  examinar sectores de un humedal donde se ha registrado previamente la presencia de una especie de anfibio de interés.
           .col-12.col-lg-6.order-1.order-lg-2.mb-5.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/img_30.png", class="img-fluid")
@@ -310,7 +310,7 @@
             p.mb-3 Dividir el territorio en grupos o unidades espaciales y seleccionar algunos para desarrollar el muestreo en su interior.
             p.mb-3
               strong Ejemplo de aplicación:
-              |  Seleccionar varias parcelas agrupadas por sectores de un paisaje rural para estudiar la vegetación presente.
+              |  seleccionar varias parcelas agrupadas por sectores de un paisaje rural para estudiar la vegetación presente.
           .col-12.col-lg-6.order-1.order-lg-2.mb-5.mb-lg-0
             figure
               img(src="@/assets/curso/tema3/img_31.png", class="img-fluid")
@@ -582,7 +582,7 @@
           figure
             img(src="@/assets/curso/tema3/img_42.png", class="img-fluid")  
         .col-12.col-lg-11.mb-0
-          p.mb-0 El uso adecuado de preservantes e insumos requiere conocer sus características, condiciones de preparación, almacenamiento y medidas de seguridad. Para facilitar su selección y manejo durante la recolección y conservación de especímenes biológicos, es importante identificar la información técnica que debe verificarse antes de utilizarlos. La siguiente figura presenta los principales campos que permiten organizar y consultar estos datos
+          p.mb-0 El uso adecuado de preservantes e insumos requiere conocer sus características, condiciones de preparación, almacenamiento y medidas de seguridad. Para facilitar su selección y manejo durante la recolección y conservación de especímenes biológicos, es importante identificar la información técnica que debe verificarse antes de utilizarlos. La siguiente figura presenta los principales campos que permiten organizar y consultar estos datos.
 
     .row.justify-content-center.align-items-stretch.mb-0
       .col-12.col-lg-10.mb-5

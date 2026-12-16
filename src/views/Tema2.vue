@@ -148,7 +148,7 @@
                 .col-6.mb-4
                   img(src="@/assets/curso/tema2/img_14.png", class="img-fluid")
                 h4.text-center Latitud
-                p.text-center.mb-0 Coordenada geográfica norte del sitio de muestreo (sistema de referencia WGS 84).
+                p.text-center.mb-0 Coordenada geográfica, norte del sitio de muestreo (sistema de referencia WGS 84).
                 p.text-center.mb-0 Ejemplo: 10° 15′ 30″ N.
             .tarjeta.color-acento-botones-vc.border.shadow.p-4.mb-0
               .row.justify-content-center.mb-0
@@ -201,7 +201,7 @@
               p.mb-3 A continuación, se invita al siguiente pódcast:
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
                 texto="<span style='font-style: normal !important;'>Un espécimen, muchas historias: del bosque al mapa."
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                :audio="require_src('@/assets/curso/podcast/222120_CF01_Podcast_01.mp3')"
                 tiempo
               )
 </template>

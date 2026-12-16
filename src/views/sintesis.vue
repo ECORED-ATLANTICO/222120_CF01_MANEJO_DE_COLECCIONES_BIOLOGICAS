@@ -15,7 +15,7 @@
     .row.justify-content-center
       .col-lg-12.mb-5.bgs.p-4.brad
         figure
-          img(src="@/assets/curso/sintesis/sintesis.svg", alt="")
+          img(src="@/assets/curso/sintesis/sintesis.svg", alt="Estructura jerárquica sobre los fundamentos para la recolección de especímenes. Presenta cuatro áreas principales: especímenes biológicos, sistemas de información geográfica y georreferenciación, recolección y manipulación de especímenes, y normativa ambiental y de seguridad y salud en el trabajo. Cada área desarrolla conceptos, procesos, recursos, criterios técnicos y lineamientos necesarios para la identificación, localización, muestreo, manejo y recolección segura de especímenes biológicos.")
       .col-auto
         a.anexo.mb-5(:href="obtenerLink('/downloads/Sintesis.pdf')" target="_blank")
           .anexo__icono

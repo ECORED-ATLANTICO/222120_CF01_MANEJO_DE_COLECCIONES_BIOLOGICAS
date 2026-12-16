@@ -109,7 +109,7 @@
             p.mb-0 Ejemplo: CBG-PLT-000123.
           div(titulo="Taxonomía")
             p.mb-2 Reino, filo, clase, orden, familia, género y especie, según corresponda.
-            p.mb-0 Ejemplo: *Plantae; Magnoliophyta; Magnoliopsida; Rosales; Fabaceae; Inga; Inga edulis.*
+            p.mb-0 Ejemplo: <em>Plantae</em>; <em>Magnoliophyta</em>; <em>Magnoliopsida</em>; <em>Rosales</em>; <em>Fabaceae</em>; <em>Inga</em>; <em>Inga edulis</em>.
           div(titulo="Procedencia")
             p.mb-2 País, departamento, municipio, localidad o área de procedencia.
             p.mb-0 Ejemplo: Colombia, Antioquia, Medellín, Reserva Natural El Romeral.
