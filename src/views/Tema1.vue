@@ -91,7 +91,7 @@
                 p.mb-0 Información sobre cómo, cuándo, quién y en qué condiciones fue recolectado el espécimen.
             .row(titulo="5" subtitulo="")
               .col-lg-12.mb-0
-                h5.mb-2 Conservación / Trazabilidad
+                h5.mb-2 Conservación/Trazabilidad
                 p.mb-0 Condiciones de preservación y métodos que permiten el seguimiento y verificación del historial del espécimen.
 
     .row.justify-content-center.align-items-center.mb-5

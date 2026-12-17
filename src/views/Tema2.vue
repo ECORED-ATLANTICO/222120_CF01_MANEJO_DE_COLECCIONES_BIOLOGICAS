@@ -140,7 +140,7 @@
               .row.justify-content-center.mb-0
                 .col-6.mb-4
                   img(src="@/assets/curso/tema2/img_13.png", class="img-fluid")
-                h4.text-center Localidad / Vereda
+                h4.text-center Localidad/Vereda
                 p.text-center.mb-0 Nombre de la localidad, corregimiento o vereda de donde proviene el ejemplar.
                 p.text-center.mb-0  Ejemplo: Vereda X.
             .tarjeta.color-acento-botones-vc.border.shadow.p-4.mb-0
@@ -155,7 +155,7 @@
                 .col-6.mb-4
                   img(src="@/assets/curso/tema2/img_15.png", class="img-fluid")
                 h4.text-center Longitud
-                p.text-center.mb-0 Coordenada geográfica oeste del sitio de muestreo (sistema de referencia WGS 84).
+                p.text-center.mb-0 Coordenada geográfica, oeste del sitio de muestreo (sistema de referencia WGS 84).
                 p.text-center.mb-0 Ejemplo: 73° 35′ 20″ W.
             .tarjeta.color-acento-botones-vc.border.shadow.p-4.mb-0
               .row.justify-content-center.mb-0
