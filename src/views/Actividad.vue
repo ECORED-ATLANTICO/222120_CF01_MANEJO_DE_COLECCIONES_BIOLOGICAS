@@ -31,7 +31,7 @@ export default {
           id: 1,
           texto:
             '¿Qué elemento permite que un espécimen biológico conserve su valor científico para futuras investigaciones?',
-          imagen: '@/assets/actividad/imagen1.png',
+          imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -57,15 +57,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que la procedencia, la identificación y los registros asociados permiten interpretar científicamente cada espécimen.',
+            '¡Has acertado! Reconoce la procedencia, la identificación y los registros asociados permiten interpretar científicamente cada espécimen.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 2,
           texto:
             '¿Cuál de los siguientes materiales corresponde a una muestra biológica no invasiva?',
-          imagen: '@/assets/actividad/imagen1.png',
+          imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -90,15 +90,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identificas que las plumas desprendidas pueden recolectarse sin capturar ni intervenir directamente al organismo.',
+            '¡Has acertado! Identifica las plumas desprendidas pueden recolectarse sin capturar ni intervenir directamente al organismo.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 3,
           texto:
             '¿Qué información permite relacionar un espécimen con las condiciones del ambiente donde se encontró?',
-          imagen: '@/assets/actividad/imagen1.png',
+          imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -124,32 +124,48 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprendes que el hábitat y la procedencia ecológica ayudan a interpretar la presencia del organismo en un lugar determinado.',
+            '¡Has acertado! Comprende que el hábitat y la procedencia ecológica ayudan a interpretar la presencia del organismo en un lugar determinado.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 4,
           texto:
             'Al describir la longitud corporal de un pez con una regla, ¿qué tipo de característica se registra?',
-          imagen: '@/assets/actividad/imagen1.png',
+          imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
-            { id: 'a', texto: 'Fisiológica.', esCorrecta: false },
-            { id: 'b', texto: 'Morfométrica.', esCorrecta: true },
-            { id: 'c', texto: 'Taxonómica.', esCorrecta: false },
-            { id: 'd', texto: 'Genética.', esCorrecta: false },
+            {
+              id: 'a',
+              texto: 'Fisiológica.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Morfométrica.',
+              esCorrecta: true,
+            },
+            {
+              id: 'c',
+              texto: 'Taxonómica.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Genética.',
+              esCorrecta: false,
+            },
           ],
           mensaje_correcto:
-            '¡Has acertado! Distingues que las características morfométricas son medidas cuantitativas obtenidas con instrumentos adecuados.',
+            '¡Has acertado! Distingue que las características morfométricas son medidas cuantitativas obtenidas con instrumentos adecuados.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 5,
           texto:
             '¿Para qué se utiliza principalmente un Sistema de Información Geográfica (SIG) en estudios de biodiversidad?',
-          imagen: '@/assets/actividad/imagen2.png',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -176,14 +192,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que un SIG permite relacionar registros biológicos con posiciones geográficas y representar su distribución.',
+            '¡Has acertado! Reconoce que un SIG permite relacionar registros biológicos con posiciones geográficas y representar su distribución.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 6,
           texto: '¿Qué se realiza al georreferenciar un sitio de recolección?',
-          imagen: '@/assets/actividad/imagen2.png',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -209,15 +225,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprendes que la georreferenciación vincula una muestra con el lugar donde fue obtenida mediante coordenadas.',
+            '¡Has acertado! Comprende que la georreferenciación vincula una muestra con el lugar donde fue obtenida mediante coordenadas.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 7,
           texto:
             '¿Cuál dato corresponde a información espacial dentro de un SIG?',
-          imagen: '@/assets/actividad/imagen2.png',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -225,24 +241,32 @@ export default {
               texto: 'La observación sobre el estado físico.',
               esCorrecta: false,
             },
-            { id: 'b', texto: 'El código de laboratorio.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'El código de laboratorio.',
+              esCorrecta: false,
+            },
             {
               id: 'c',
               texto: 'Las coordenadas geográficas del sitio de muestreo.',
               esCorrecta: true,
             },
-            { id: 'd', texto: 'El nombre del colector.', esCorrecta: false },
+            {
+              id: 'd',
+              texto: 'El nombre del colector.',
+              esCorrecta: false,
+            },
           ],
           mensaje_correcto:
-            '¡Has acertado! Diferencias los datos espaciales, como las coordenadas, de los datos alfanuméricos que describen un registro.',
+            '¡Has acertado! Diferencia que los datos espaciales, como las coordenadas, de los datos alfanuméricos que describen un registro.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 8,
           texto:
             'Al registrar la ubicación de un espécimen, ¿qué práctica favorece la trazabilidad geográfica?',
-          imagen: '@/assets/actividad/imagen2.png',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -269,15 +293,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identificas que la latitud, la longitud y su referencia permiten localizar e interpretar el sitio de colecta.',
+            '¡Has acertado! Identifica que la latitud, la longitud y su referencia permiten localizar e interpretar el sitio de colecta.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 9,
           texto:
             '¿Qué método permite registrar aves sin necesidad de capturarlas?',
-          imagen: '@/assets/actividad/imagen3.png',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -303,15 +327,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que la observación directa permite documentar presencia y comportamiento mediante registros sin captura.',
+            '¡Has acertado! Reconoce que la observación directa permite documentar presencia y comportamiento mediante registros sin captura.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 10,
           texto:
             '¿Qué criterio debe orientar la selección de una técnica de recolección?',
-          imagen: '@/assets/actividad/imagen3.png',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -339,15 +363,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprendes que la técnica debe responder al organismo, al ambiente, al objetivo y a las medidas de bioseguridad.',
+            '¡Has acertado! Comprende que la técnica debe responder al organismo, al ambiente, al objetivo y a las medidas de bioseguridad.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 11,
           texto:
             '¿Cuál es la finalidad de asignar un código único a una muestra desde el campo?',
-          imagen: '@/assets/actividad/imagen3.png',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -373,20 +397,32 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que un identificador único permite seguir la muestra desde la colecta hasta su procesamiento y depósito.',
+            '¡Has acertado! Reconoce que un identificador único permite seguir la muestra desde la colecta hasta su procesamiento y depósito.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 12,
           texto:
             'En un recorrido se establecen estaciones de observación cada 200 metros. ¿Qué tipo de muestreo se aplica?',
-          imagen: '@/assets/actividad/imagen3.png',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
-            { id: 'a', texto: 'Sistemático.', esCorrecta: true },
-            { id: 'b', texto: 'Aleatorio simple.', esCorrecta: false },
-            { id: 'c', texto: 'Dirigido por conveniencia.', esCorrecta: false },
+            {
+              id: 'a',
+              texto: 'Sistemático.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'Aleatorio simple.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Dirigido por conveniencia.',
+              esCorrecta: false,
+            },
             {
               id: 'd',
               texto: 'Por conglomerados sin intervalos.',
@@ -394,18 +430,22 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identificas el muestreo sistemático porque las unidades se distribuyen según intervalos regulares.',
+            '¡Has acertado! Identifica el muestreo sistemático porque las unidades se distribuyen según intervalos regulares.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 13,
           texto:
             'Si se dividen áreas de bosque, pastizal y matorral para muestrear en cada una, ¿qué diseño se emplea?',
-          imagen: '@/assets/actividad/imagen4.png',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
-            { id: 'a', texto: 'Muestreo estratificado.', esCorrecta: true },
+            {
+              id: 'a',
+              texto: 'Muestreo estratificado.',
+              esCorrecta: true,
+            },
             {
               id: 'b',
               texto:
@@ -424,14 +464,14 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que la estratificación permite representar sectores con características ambientales diferenciadas.',
+            '¡Has acertado! Reconoce que la estratificación permite representar sectores con características ambientales diferenciadas.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 14,
           texto: '¿Qué expresa el esfuerzo de muestreo biológico?',
-          imagen: '@/assets/actividad/imagen4.png',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -457,15 +497,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Distingues que el esfuerzo reúne tiempo, unidades o recursos invertidos para obtener información del universo de estudio.',
+            '¡Has acertado! Distingue que el esfuerzo reúne tiempo, unidades o recursos invertidos para obtener información del universo de estudio.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 15,
           texto:
             '¿Qué acción favorece la representatividad de un muestreo en una zona ambientalmente diversa?',
-          imagen: '@/assets/actividad/imagen4.png',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -491,15 +531,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprendes que la representatividad espacial requiere considerar los hábitats o unidades ecológicas relevantes.',
+            '¡Has acertado! Comprende que la representatividad espacial requiere considerar los hábitats o unidades ecológicas relevantes.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 16,
           texto:
             'Antes de salir al campo, ¿qué debe establecer el equipo de investigación?',
-          imagen: '@/assets/actividad/imagen4.png',
+          imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -525,15 +565,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que la planeación integra decisiones técnicas, logísticas, documentales y de seguridad antes de recolectar.',
+            '¡Has acertado! Reconoce que la planeación integra decisiones técnicas, logísticas, documentales y de seguridad antes de recolectar.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 17,
           texto:
             '¿Cuál es una actuación adecuada para manipular un espécimen animal durante la recolección?',
-          imagen: '@/assets/actividad/imagen5.png',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -561,15 +601,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identificas que la manipulación responsable protege tanto el bienestar del organismo como la seguridad del personal.',
+            '¡Has acertado! Identifica que la manipulación responsable protege tanto el bienestar del organismo como la seguridad del personal.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 18,
           texto:
             '¿Qué se debe verificar antes de utilizar equipos y materiales de colecta?',
-          imagen: '@/assets/actividad/imagen5.png',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -595,15 +635,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que revisar los recursos antes de trabajar ayuda a evitar errores, contaminación y accidentes.',
+            '¡Has acertado! Reconoce que revisar los recursos antes de trabajar ayuda a evitar errores, contaminación y accidentes.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 19,
           texto:
             '¿Qué principio debe cumplirse frente a la normativa ambiental aplicable a una recolección científica?',
-          imagen: '@/assets/actividad/imagen5.png',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -631,15 +671,15 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprendes que la colecta científica debe realizarse conforme a las autorizaciones, restricciones y procedimientos aplicables.',
+            '¡Has acertado! Comprende que la colecta científica debe realizarse conforme a las autorizaciones, restricciones y procedimientos aplicables.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
         {
           id: 20,
           texto:
             'Ante un riesgo identificado durante una jornada de recolección, ¿qué actuación corresponde a una gestión preventiva?',
-          imagen: '@/assets/actividad/imagen5.png',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
@@ -667,15 +707,11 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoces que la seguridad exige evaluar peligros y aplicar medidas preventivas para proteger al personal y los especímenes.',
+            '¡Has acertado! Reconoce que la seguridad exige evaluar peligros y aplicar medidas preventivas para proteger al personal y los especímenes.',
           mensaje_incorrecto:
-            'Revisa el contenido del componente formativo y vuelve a intentarlo.',
+            'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
       ],
-      mensaje_final_aprobado:
-        '¡Excelente! Has demostrado que comprendes los fundamentos de la recolección de especímenes, el muestreo, la georreferenciación y las medidas de seguridad. Continúa aplicando estos conocimientos durante tus actividades de formación.',
-      mensaje_final_reprobado:
-        'Aún puedes fortalecer tus conocimientos. Revisa los temas del componente formativo, identifica las preguntas que necesitas repasar y vuelve a realizar la actividad.',
     },
     parrafo: {
       tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
