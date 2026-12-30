@@ -161,7 +161,7 @@
           figure.p-0.m-0.h-100
             img(src="@/assets/curso/tema4/img_15.png" class="img-fluid w-100 h-100 object-fit-cover").p-0
         .col-12.col-xl-7.p-5
-          p.mb-0 La manipulación de fauna silvestre y muestras biológicas puede representar riesgos físicos, químicos y biológicos. Entre los riesgos biológicos se encuentra la exposición a agentes zoonóticos que pueden estar presentes en sangre, saliva, orina, heces y otros fluidos corporales de los animales (Carreño et al., 2026).
+          p.mb-0 La manipulación de fauna silvestre y muestras biológicas puede representar riesgos físicos, químicos y biológicos. Entre los riesgos biológicos se encuentra la exposición a agentes zoonóticos que pueden estar presentes en sangre, saliva, orina, heces y otros fluidos corporales de los animales (Carreño  <em>et al.</em>, 2026).
 
     .row.justify-content-center.align-items-stretch.mb-3
       .col-12.col-lg-10.mb-5
@@ -200,18 +200,18 @@
           h5 Figura 7.
           |    Modelo integrado de seguridad durante la recolección
         figure.mb-0(data-aos="flip-left")
-          img(src='@/assets/curso/tema4/img_20.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica.").mb-0
-          img(src='@/assets/curso/tema4/img_21.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica.").mb-0
+          img(src='@/assets/curso/tema4/img_20.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un proceso organizado para realizar actividades de campo de manera segura y responsable. En el centro se destaca un enfoque integral de protección, y alrededor se disponen varias etapas conectadas en secuencia, cada una acompañada por íconos y textos breves. En conjunto, la imagen muestra cómo se articulan la planeación, la prevención, el manejo adecuado de materiales y el registro de información para favorecer un trabajo ordenado, seguro y técnicamente confiable.").mb-0
+          img(src='@/assets/curso/tema4/img_21.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un proceso organizado para realizar actividades de campo de manera segura y responsable. En el centro se destaca un enfoque integral de protección, y alrededor se disponen varias etapas conectadas en secuencia, cada una acompañada por íconos y textos breves. En conjunto, la imagen muestra cómo se articulan la planeación, la prevención, el manejo adecuado de materiales y el registro de información para favorecer un trabajo ordenado, seguro y técnicamente confiable.").mb-0
 
     .row.justify-content-center.align-items-center.mb-0
       .col-12.col-lg-10.mb-5(data-aos="zoom-in-right")
         .tarjeta.tarjeta--fondo-img-02.py-4.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-7.mt-5.mb-5.pe-0.pe-xl-5.me-0.me-xl-2
-              p.mb-3 A continuación, se invita al siguiente pódcast:
+              p.mb-3 A continuación, se invita a consultar el pódcast:
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
-                texto="<span style='font-style: normal !important;'>Un espécimen, muchas historias: del bosque al mapa."
-                :audio="require_src('@/assets/curso/podcast/podcast1.mp3')"
+                texto="<span style='font-style: normal !important;'>Recolectar con criterio: ciencia, seguridad y respeto por la biodiversidad."
+                :audio="require_src('@/assets/curso/podcast/222120_CF01_Podcast_02.mp3')"
                 tiempo
               )
 </template>

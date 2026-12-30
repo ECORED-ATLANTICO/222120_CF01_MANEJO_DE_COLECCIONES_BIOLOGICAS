@@ -5,7 +5,7 @@
     .titulo-principal.color-acento-contenido
       .titulo-principal__numero
         span 2
-      h1 Sistema de información geográfica y georeferenciación	
+      h1 Sistema de información geográfica y georreferenciación	
 
     .row.justify-content-center.align-items-center.mb-3
       .col-6.col-lg-3.mb-4.mb-lg-0
@@ -14,7 +14,7 @@
       .col-12.col-lg-9
         p.mb-4(data-aos="fade-right") La información geográfica constituye uno de los componentes fundamentales de la documentación de especímenes biológicos. La localización espacial permite relacionar la presencia de una especie con un territorio determinado y analizar patrones de distribución, diversidad, hábitat y cambios ambientales.
         .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-0(data-aos="fade-right") 
-          p.mb-0 El manual de métodos para inventarios de biodiversidad desarrolla un componente específico sobre coordenadas geográficas y documentación de los sitios de observación y muestreo. El documento incluye contenidos sobre coordenadas geográficas, sistemas de coordenadas y estimación de coordenadas a partir de cartografía (Villarreal et al., 2004).
+          p.mb-0 El manual de métodos para inventarios de biodiversidad desarrolla un componente específico sobre coordenadas geográficas y documentación de los sitios de observación y muestreo. El documento incluye contenidos sobre coordenadas geográficas, sistemas de coordenadas y estimación de coordenadas a partir de cartografía (Villarreal <em>et al.</em>, 2004).
 
     Separador
 
@@ -57,7 +57,7 @@
     Separador
 
     #t_2_3.titulo-segundo.color-acento-contenido
-      .h2(data-aos="fade-right") 2.3 Georeferenciación
+      .h2(data-aos="fade-right") 2.3 Georreferenciación
     .mb-0
 
     p.mb-5(data-aos="fade-right") Consiste en asignar una posición espacial conocida a un objeto, sitio o registro, utilizando un sistema de coordenadas. Para los especímenes recolectados en campo, las coordenadas permiten vincular físicamente el material biológico con el lugar donde fue obtenido.
@@ -198,7 +198,7 @@
         .tarjeta.tarjeta--fondo-img-02.py-4.px-5.mb-0(data-aos="zoom-in-right")
           .row.justify-content-end.align-items-center.mb-0
             .col-12.col-xl-7.mt-5.mb-5.pe-0.pe-xl-5.me-0.me-xl-2
-              p.mb-3 A continuación, se invita al siguiente pódcast:
+              p.mb-3 A continuación, se invita a consultar el pódcast:
               TarjetaAudio.color-acento-contenido.p-3.mb-0(
                 texto="<span style='font-style: normal !important;'>Un espécimen, muchas historias: del bosque al mapa."
                 :audio="require_src('@/assets/curso/podcast/222120_CF01_Podcast_01.mp3')"

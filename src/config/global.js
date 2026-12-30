@@ -46,7 +46,7 @@ export default {
       {
         nombreRuta: 'tema2',
         numero: '2',
-        titulo: 'Sistema de información geográfica y georeferenciación',
+        titulo: 'Sistema de información geográfica y georreferenciación',
         desarrolloContenidos: true,
         subMenu: [
           {
@@ -61,7 +61,7 @@ export default {
           },
           {
             numero: '2.3',
-            titulo: 'Georeferenciación',
+            titulo: 'georreferenciación',
             hash: 't_2_3',
           },
         ],
@@ -432,6 +432,36 @@ export default {
           nombre: 'Nelson Iván Vera Briceño',
           cargo: 'Animador y productor audiovisual',
           centro: 'Centro de Comercio y Servicios - Regional Atlántico',
+        },
+        {
+          nombre: 'Zuleidy María Ruiz Torres',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'Juan Felipe Cuenca Chacó',
+          cargo: 'Guionista',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'María Carolina Tamayo López',
+          cargo: 'Locutora',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'German Acosta Ramo',
+          cargo: 'Locutor',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
+        },
+        {
+          nombre: 'José Eduardo Solano Rivero',
+          cargo: 'Animador y productor audiovisual',
+          centro:
+            'Centro Agroempresarial y Desarrollo Pecuario del Huila - Regional Huila',
         },
       ],
     },

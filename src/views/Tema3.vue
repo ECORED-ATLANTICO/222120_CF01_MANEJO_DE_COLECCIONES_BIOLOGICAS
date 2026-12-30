@@ -59,13 +59,13 @@
             td.text-start Consiste en registrar individuos sin capturarlos. Puede complementarse con fotografías, grabaciones, conteos y registro de coordenadas. Es especialmente útil cuando el objetivo es obtener información de presencia, comportamiento o distribución.
           tr.bg-table-02
             td.text-center Métodos de captura
-            td.text-start Dependiendo del grupo biológico pueden utilizarse diferentes dispositivos. En mamíferos pequeños, Carreño et al. (2026) mencionan trampas Sherman, Tomahawk, trampas de golpe y trampas de caída; para mamíferos voladores se utilizan redes de niebla y trampas de arpa.
+            td.text-start Dependiendo del grupo biológico pueden utilizarse diferentes dispositivos. En mamíferos pequeños, Carreño <em>et al.</em> (2026) mencionan trampas Sherman, Tomahawk, trampas de golpe y trampas de caída; para mamíferos voladores se utilizan redes de niebla y trampas de arpa.
           tr.bg-table-01
             td.text-center Recolección de muestras no invasivas
             td.text-start Incluye la obtención de materiales como heces, pelo, plumas, secreciones y otros elementos que pueden obtenerse sin realizar procedimientos invasivos sobre el individuo. Estas muestras pueden disminuir el impacto sobre los animales y, en algunos casos, permiten obtener información genética, parasitológica, hormonal o microbiológica.
           tr.bg-table-02
             td.text-center Recolección de tejidos
-            td.text-start Cuando el objetivo sea realizar análisis genéticos, los tejidos deben recolectarse evitando contaminación y deterioro. Gonzalez y Arenas-Castro (2017) resaltan el valor de las colecciones de tejidos como repositorios de información genética para estudios filogenéticos, filogeográficos y poblacionales. La guía de Soto-Calderón et al. (2023) contempla muestras de sangre, escamas, plumas, pelo, tejidos, heces, secreciones y otros materiales.
+            td.text-start Cuando el objetivo sea realizar análisis genéticos, los tejidos deben recolectarse evitando contaminación y deterioro. Gonzalez y Arenas-Castro (2017) resaltan el valor de las colecciones de tejidos como repositorios de información genética para estudios filogenéticos, filogeográficos y poblacionales. La guía de Soto-Calderón <em>et al.</em> (2023) contempla muestras de sangre, escamas, plumas, pelo, tejidos, heces, secreciones y otros materiales.
           tr.bg-table-01
             td.text-center Recolección de especímenes muertos
             td.text-start Los animales encontrados muertos pueden constituir muestras de oportunidad. Muñoz et al. (2017) destacan que individuos encontrados muertos por accidentes u otras causas pueden proporcionar información valiosa, siempre que se aproveche adecuadamente la oportunidad y se documente su procedencia.
@@ -105,7 +105,7 @@
               figure
                 img(src="@/assets/curso/tema3/img_8.png", class="img-fluid")  
             .col-12.col-lg-11.mb-0(data-aos="fade-right")
-              p.mb-0 Uno de los principios fundamentales es reducir el estrés y el riesgo tanto para el organismo como para el investigador. En el caso de los mamíferos, Carreño et al. (2026) recomiendan realizar la manipulación con precaución para reducir el estrés del animal y prevenir lesiones o exposición a agentes patógenos.
+              p.mb-0 Uno de los principios fundamentales es reducir el estrés y el riesgo tanto para el organismo como para el investigador. En el caso de los mamíferos, Carreño <em>et al.</em> (2026) recomiendan realizar la manipulación con precaución para reducir el estrés del animal y prevenir lesiones o exposición a agentes patógenos.
         p.mb-0(data-aos="fade-right") Una vez capturados los individuos, deben mantenerse en condiciones que permitan su adecuada identificación y manejo. En mamíferos pequeños, por ejemplo, se recomienda utilizar bolsas de tela individuales y registrar en ellas el número de red o trampa y otros datos que permitan individualizar el ejemplar.
       .col-6.col-lg-3.order-1.order-lg-2.mb-5.mb-lg-0
         figure
@@ -116,7 +116,7 @@
         h4.subtitulo-destacado__texto Identificación y trazabilidad
 
     p.mb-5(data-aos="fade-right") La trazabilidad comienza con la asignación de un código único. Este código debe mantenerse durante todas las etapas del proceso.
-    p.mb-5(data-aos="fade-right") La guía de Soto-Calderón et al. (2023) establece que el código de la muestra debe coincidir con el registrado en la etiqueta del espécimen, la libreta de campo y las bases de datos. Entre los datos mínimos se incluyen código, fecha, municipio, localidad, coordenadas, información taxonómica, sexo, edad, tipo de muestra, preservante y datos del colector.
+    p.mb-5(data-aos="fade-right") La guía de Soto-Calderón <em>et al.</em> (2023) establece que el código de la muestra debe coincidir con el registrado en la etiqueta del espécimen, la libreta de campo y las bases de datos. Entre los datos mínimos se incluyen código, fecha, municipio, localidad, coordenadas, información taxonómica, sexo, edad, tipo de muestra, preservante y datos del colector.
 
     .row.justify-content-center.align-items-center.mb-5
       .col-8.col-lg-4.mb-5.mb-lg-0(data-aos="fade-up")
@@ -221,9 +221,9 @@
 
     .row.justify-content-center.align-items-center.mb-3
       .col-12.col-lg-9.order-2.order-lg-1.mb-0
-        p.mb-4(data-aos="fade-right") En los inventarios de biodiversidad, el diseño del muestreo debe permitir establecer una relación clara entre el universo de estudio, el sitio de muestreo, la unidad de muestreo, el esfuerzo aplicado y la variable de respuesta. El Manual de métodos para el desarrollo de inventarios de biodiversidad presenta precisamente esta relación y dedica un apartado específico a la representatividad del muestreo y la riqueza de especies (Villarreal et al., 2004).
+        p.mb-4(data-aos="fade-right") En los inventarios de biodiversidad, el diseño del muestreo debe permitir establecer una relación clara entre el universo de estudio, el sitio de muestreo, la unidad de muestreo, el esfuerzo aplicado y la variable de respuesta. El Manual de métodos para el desarrollo de inventarios de biodiversidad presenta precisamente esta relación y dedica un apartado específico a la representatividad del muestreo y la riqueza de especies (Villarreal <em>et al.</em>, 2004).
         .tarjeta.tarjeta--fondo-img-01.py-3.px-4.mb-0(data-aos="fade-right") 
-          p.mb-0 El muestreo no consiste simplemente en recolectar la mayor cantidad posible de ejemplares. Debe existir correspondencia entre la pregunta de investigación, la metodología y el esfuerzo de muestreo. Carreño et al. (2026) señalan, por ejemplo, que los métodos de captura de mamíferos se seleccionan de acuerdo con el grupo biológico y con el objetivo de la vigilancia o la pregunta de investigación.
+          p.mb-0 El muestreo no consiste simplemente en recolectar la mayor cantidad posible de ejemplares. Debe existir correspondencia entre la pregunta de investigación, la metodología y el esfuerzo de muestreo. Carreño <em>et al.</em> (2026) señalan, por ejemplo, que los métodos de captura de mamíferos se seleccionan de acuerdo con el grupo biológico y con el objetivo de la vigilancia o la pregunta de investigación.
       .col-6.col-lg-3.order-1.order-lg-2.mb-5.mb-lg-0
         figure
           img(src="@/assets/curso/tema3/img_22.png", class="img-fluid")
@@ -553,7 +553,7 @@
         role="img"
       )
       .bloque-texto-g__texto.p-4
-        p.mb-0 La Guía para la colecta de muestras biológicas de especies silvestres para análisis genéticos presenta una relación de materiales que incluye tapabocas, guantes, mechero, tijeras de disección, pinzas, bisturí, recipientes para cortopunzantes, sacabocados, hisopos, bolsas herméticas, jeringas, tarjetas FTA, tubos cónicos, crioviales, alcohol, toallas, algodón, bolsas de papel, GPS, anestésico, tubos capilares, soluciones y marcadores (Soto-Calderón et al., 2023).
+        p.mb-0 La Guía para la colecta de muestras biológicas de especies silvestres para análisis genéticos presenta una relación de materiales que incluye tapabocas, guantes, mechero, tijeras de disección, pinzas, bisturí, recipientes para cortopunzantes, sacabocados, hisopos, bolsas herméticas, jeringas, tarjetas FTA, tubos cónicos, crioviales, alcohol, toallas, algodón, bolsas de papel, GPS, anestésico, tubos capilares, soluciones y marcadores (Soto-Calderón <em>et al.</em>, 2023).
 
     .row.justify-content-center.align-items-stretch.mb-5
       .col-6.col-lg-3.mb-5.mb-lg-0
@@ -568,7 +568,7 @@
           div(titulo="Material de identificación")
             p.mb-0 Permite reconocer, codificar y documentar cada espécimen desde el momento de su recolección, relacionándolo con información sobre su procedencia, fecha, responsable y condiciones de obtención. Estos registros favorecen la organización, el seguimiento y la trazabilidad de las muestras. Se utilizan etiquetas, marcadores indelebles, lápices, fichas de identificación y formatos de campo.
           div(titulo="Material de conservación")
-            p.mb-0 Ayuda a mantener las características físicas, químicas y moleculares de las muestras, reduciendo su deterioro y favoreciendo su utilización en estudios posteriores. La selección de estos elementos depende de la naturaleza del espécimen, el análisis requerido y las condiciones de preservación establecidas. Se emplean crio viales, tubos, preservantes, alcohol y soluciones específicas definidas por el protocolo.
+            p.mb-0 Ayuda a mantener las características físicas, químicas y moleculares de las muestras, reduciendo su deterioro y favoreciendo su utilización en estudios posteriores. La selección de estos elementos depende de la naturaleza del espécimen, el análisis requerido y las condiciones de preservación establecidas. Se emplean crioviales, tubos, preservantes, alcohol y soluciones específicas definidas por el protocolo.
           div(titulo="Material de transporte")
             p.mb-0 Garantiza condiciones apropiadas para movilizar los especímenes desde el lugar de recolección hasta el laboratorio o la colección biológica, procurando evitar pérdidas, derrames, contaminación o alteraciones de las muestras. Para ello, se utilizan cajas porta viales, recipientes herméticos, sistemas de refrigeración y embalajes adecuados según los requerimientos del material biológico.
 
@@ -622,7 +622,7 @@
             p.mb-0 Ejemplos: redes entomológicas, redes de niebla, trampas Sherman, trampas Tomahawk y nasas.
           .tarjeta.color-primario-v.p-4.h-100.d-flex.flex-column.justify-content-center(titulo="Herramientas de extracción")
             p.mb-0 Se utilizan para obtener especímenes vegetales, estructuras biológicas o pequeñas muestras de tejido, procurando minimizar los daños y conservar las características necesarias para su estudio.
-            p.mb-0 Ejemplos: tijeras podadoras, cortarramas, pinzas de disección, bisturíes y sacabocados de muestreo.
+            p.mb-0 Ejemplos: tijeras podadoras, cortaramas, pinzas de disección, bisturíes y sacabocados de muestreo.
           .tarjeta.color-primario-v.p-4.h-100.d-flex.flex-column.justify-content-center(titulo="Equipos de medición")
             p.mb-0 Permiten determinar características físicas de los organismos y registrar variables relevantes durante el muestreo, favoreciendo la precisión y comparabilidad de la información.
             p.mb-0 Ejemplos: calibradores, cintas métricas, balanzas portátiles y termómetros.

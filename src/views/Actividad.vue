@@ -22,7 +22,7 @@ export default {
       tema: 'Fundamentos para la recolección de especímenes.',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> verificar tu comprensión y aplicación de los Fundamentos de los especímenes biológicos, la información geográfica, el muestreo, las técnicas de recolección y las medidas ambientales y de seguridad.',
+        '<b> Objetivo:</b> verificar su comprensión y aplicación de los Fundamentos de los especímenes biológicos, la información geográfica, el muestreo, las técnicas de recolección y las medidas ambientales y de seguridad.',
       barajarPreguntas: true,
       titulo_aprobado: '¡BUEN TRABAJO!',
       titulo_reprobado: 'VUELVA A INTENTARLO',
@@ -57,7 +57,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce la procedencia, la identificación y los registros asociados permiten interpretar científicamente cada espécimen.',
+            'Reconoce la procedencia, la identificación y los registros asociados permiten interpretar científicamente cada espécimen.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -90,7 +90,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identifica las plumas desprendidas pueden recolectarse sin capturar ni intervenir directamente al organismo.',
+            'Identifica las plumas desprendidas pueden recolectarse sin capturar ni intervenir directamente al organismo.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -124,7 +124,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprende que el hábitat y la procedencia ecológica ayudan a interpretar la presencia del organismo en un lugar determinado.',
+            'Comprende que el hábitat y la procedencia ecológica ayudan a interpretar la presencia del organismo en un lugar determinado.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -157,7 +157,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Distingue que las características morfométricas son medidas cuantitativas obtenidas con instrumentos adecuados.',
+            'Distingue que las características morfométricas son medidas cuantitativas obtenidas con instrumentos adecuados.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -192,7 +192,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que un SIG permite relacionar registros biológicos con posiciones geográficas y representar su distribución.',
+            'Reconoce que un SIG permite relacionar registros biológicos con posiciones geográficas y representar su distribución.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -225,7 +225,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprende que la georreferenciación vincula una muestra con el lugar donde fue obtenida mediante coordenadas.',
+            'Comprende que la georreferenciación vincula una muestra con el lugar donde fue obtenida mediante coordenadas.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -258,7 +258,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Diferencia que los datos espaciales, como las coordenadas, de los datos alfanuméricos que describen un registro.',
+            'Diferencia que los datos espaciales, como las coordenadas, de los datos alfanuméricos que describen un registro.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -293,7 +293,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identifica que la latitud, la longitud y su referencia permiten localizar e interpretar el sitio de colecta.',
+            'Identifica que la latitud, la longitud y su referencia permiten localizar e interpretar el sitio de colecta.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -327,7 +327,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que la observación directa permite documentar presencia y comportamiento mediante registros sin captura.',
+            'Reconoce que la observación directa permite documentar presencia y comportamiento mediante registros sin captura.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -363,7 +363,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprende que la técnica debe responder al organismo, al ambiente, al objetivo y a las medidas de bioseguridad.',
+            'Comprende que la técnica debe responder al organismo, al ambiente, al objetivo y a las medidas de bioseguridad.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -397,7 +397,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que un identificador único permite seguir la muestra desde la colecta hasta su procesamiento y depósito.',
+            'Reconoce que un identificador único permite seguir la muestra desde la colecta hasta su procesamiento y depósito.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -430,7 +430,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identifica el muestreo sistemático porque las unidades se distribuyen según intervalos regulares.',
+            'Identifica el muestreo sistemático porque las unidades se distribuyen según intervalos regulares.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -464,7 +464,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que la estratificación permite representar sectores con características ambientales diferenciadas.',
+            'Reconoce que la estratificación permite representar sectores con características ambientales diferenciadas.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -497,7 +497,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Distingue que el esfuerzo reúne tiempo, unidades o recursos invertidos para obtener información del universo de estudio.',
+            'Distingue que el esfuerzo reúne tiempo, unidades o recursos invertidos para obtener información del universo de estudio.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -531,7 +531,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprende que la representatividad espacial requiere considerar los hábitats o unidades ecológicas relevantes.',
+            'Comprende que la representatividad espacial requiere considerar los hábitats o unidades ecológicas relevantes.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -565,7 +565,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que la planeación integra decisiones técnicas, logísticas, documentales y de seguridad antes de recolectar.',
+            'Reconoce que la planeación integra decisiones técnicas, logísticas, documentales y de seguridad antes de recolectar.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -601,7 +601,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Identifica que la manipulación responsable protege tanto el bienestar del organismo como la seguridad del personal.',
+            'Identifica que la manipulación responsable protege tanto el bienestar del organismo como la seguridad del personal.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -635,7 +635,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que revisar los recursos antes de trabajar ayuda a evitar errores, contaminación y accidentes.',
+            'Reconoce que revisar los recursos antes de trabajar ayuda a evitar errores, contaminación y accidentes.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -671,7 +671,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Comprende que la colecta científica debe realizarse conforme a las autorizaciones, restricciones y procedimientos aplicables.',
+            'Comprende que la colecta científica debe realizarse conforme a las autorizaciones, restricciones y procedimientos aplicables.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },
@@ -707,7 +707,7 @@ export default {
             },
           ],
           mensaje_correcto:
-            '¡Has acertado! Reconoce que la seguridad exige evaluar peligros y aplicar medidas preventivas para proteger al personal y los especímenes.',
+            'Reconoce que la seguridad exige evaluar peligros y aplicar medidas preventivas para proteger al personal y los especímenes.',
           mensaje_incorrecto:
             'Revise el contenido del componente formativo y vuelve a intentarlo.',
         },

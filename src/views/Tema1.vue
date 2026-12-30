@@ -44,17 +44,15 @@
     p.mb-5(data-aos="fade-right") De acuerdo con el Decreto 1376 de 2013, por el cual se reglamenta el permiso de recolección de especímenes de especies silvestres de la diversidad biológica con fines de investigación científica no comercial, se entiende por “espécimen de especie silvestre de la diversidad biológica” todo organismo silvestre de la diversidad biológica vivo o muerto, o cualquiera de sus productos, partes o derivados (Ministerio de Ambiente y Desarrollo Sostenible [MADS], 2013).
 
     .row.justify-content-center.align-items-stretch.mb-5
-      .col-12.col-lg-6.mb-4.mb-lg-0
+      .col-12.col-lg-12.mb-4.mb-lg-0
         .tarjeta.color-primario-vc.py-3.px-4.mb-0.h-100.w-100.d-flex.align-items-center
           .row.justify-content-center.align-items-center.mb-0
-            .col-2.col-lg-2.mb-4.py-0.px-1.mb-lg-0.d-none.d-lg-block(data-aos="fade-right")
+            .col-2.col-lg-1.mb-4.py-0.px-1.mb-lg-0.d-none.d-lg-block(data-aos="fade-right")
               figure
                 img(src="@/assets/curso/tema1/img_6.png", class="img-fluid")
-            .col-12.col-lg-10.mb-0(data-aos="fade-right")
+            .col-12.col-lg-11.mb-0(data-aos="fade-right")
               p.mb-0 Esta definición es especialmente importante porque amplía el concepto de espécimen más allá del organismo completo. Por tanto, pueden considerarse especímenes, según el contexto de la investigación, tanto individuos vivos o muertos como sus partes, productos o derivados. Esto incluye, por ejemplo, tejidos, órganos, sangre, pelo, plumas, escamas u otros materiales biológicos obtenidos de especies silvestres.
-      .col-12.col-lg-6.mb-0(data-aos="fade-right")
-        .tarjeta.color-secundario-vc.py-3.px-4.mb-0.h-100.w-100.d-flex.align-items-center
-          p.mb-0 De acuerdo con el Decreto 1376 de 2013, por el cual se reglamenta el permiso de recolección de especímenes de especies silvestres de la diversidad biológica con fines de investigación científica no comercial, se entiende por “espécimen de especie silvestre de la diversidad biológica” todo organismo silvestre de la diversidad biológica vivo o muerto, o cualquiera de sus productos, partes o derivados (Ministerio de Ambiente y Desarrollo Sostenible [MADS], 2013).
+      
 
     .row.justify-content-center.align-items-center.mb-5
       .col-2.col-lg-1.mb-4.py-0.px-1.mb-lg-0.d-none.d-lg-block(data-aos="fade-right")
@@ -97,9 +95,9 @@
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-10.mb-5
         .cajon.color-acento-contenido.py-3.px-4(data-aos="fade-right")
-          p.mb-0 Muñoz et al. (2017) destacan que antes de iniciar la recolección deben diseñarse una hoja de registro y un sistema de identificación. El código debe ser irrepetible y permitir mantener el control de las muestras desde el campo hasta su procesamiento y análisis.
+          p.mb-0 Muñoz <em>et al.</em> (2017) destacan que antes de iniciar la recolección deben diseñarse una hoja de registro y un sistema de identificación. El código debe ser irrepetible y permitir mantener el control de las muestras desde el campo hasta su procesamiento y análisis.
       .col-12.col-lg-10.mb-0
-        p.mb-0(data-aos="fade-right") La información asociada es tan importante como el material biológico. Variables biológicas, ambientales, geográficas, sociales y culturales permiten interpretar diferencias y similitudes entre los resultados obtenidos y comprender los factores que pueden determinar la presencia o ausencia de organismos en un sitio determinado (Muñoz et al., 2017).
+        p.mb-0(data-aos="fade-right") La información asociada es tan importante como el material biológico. Variables biológicas, ambientales, geográficas, sociales y culturales permiten interpretar diferencias y similitudes entre los resultados obtenidos y comprender los factores que pueden determinar la presencia o ausencia de organismos en un sitio determinado (Muñoz <em>et al.</em>, 2017).
 
     .row.justify-content-center.align-items-stretch.mb-5
       .col-12.col-lg-9.order-2.order-lg-1.mb-0
@@ -264,7 +262,7 @@
 
     .row.justify-content-center.align-items-center.mb-5
       .col-12.col-lg-5.mb-4.mb-lg-0
-        p.mb-0(data-aos="fade-right") La información de hábitat no debe limitarse a una descripción general del paisaje. En los inventarios de biodiversidad es necesario registrar información que permita reconstruir las condiciones del sitio de observación o muestreo. El manual de inventarios de biodiversidad incorpora un componente específico dedicado a la documentación y descripción geográfica de los sitios de observación y muestreo (Villarreal et al., 2004).
+        p.mb-0(data-aos="fade-right") La información de hábitat no debe limitarse a una descripción general del paisaje. En los inventarios de biodiversidad es necesario registrar información que permita reconstruir las condiciones del sitio de observación o muestreo. El manual de inventarios de biodiversidad incorpora un componente específico dedicado a la documentación y descripción geográfica de los sitios de observación y muestreo (Villarreal <em>et al.</em>, 2004).
       .col-12.col-lg-7.mb-4.mb-lg-0
         .tarjeta.color-secundario-vc.py-3.px-4.mb-0.h-100.w-100
           p.mb-3 Entre los datos de interés se encuentran:
@@ -312,13 +310,13 @@
               figure
                 img(src="@/assets/curso/tema1/img_24.png", class="img-fluid")
             .col-12.col-lg-11.mb-0(data-aos="fade-right")
-              p.mb-0 El registro conjunto de estas variables permite analizar la relación entre los organismos y su ambiente. Muñoz et al. (2017) señalan que los datos asociados a la muestra permiten interpretar los resultados y realizar análisis que integren las variables ambientales, geográficas y biológicas.
+              p.mb-0 El registro conjunto de estas variables permite analizar la relación entre los organismos y su ambiente. Muñoz <em>et al.</em> (2017) señalan que los datos asociados a la muestra permiten interpretar los resultados y realizar análisis que integren las variables ambientales, geográficas y biológicas.
       .col-12.col-lg-10.mb-5
         p.mb-0(data-aos="fade-right") El hábitat también debe considerarse al momento de planificar la recolección. La normativa ambiental suministrada establece que el número de muestras, la frecuencia y los sitios de muestreo deben determinarse de manera que se eviten efectos negativos sobre las especies y los ecosistemas, incluyendo la sobre colecta y la afectación de lugares críticos para la reproducción o de ciclos biológicos (MADS, 2013).
       .col-12.col-lg-10.mb-0
         .titulo-sexto.color-acento-contenido.mb-5(data-aos="flip-left")
           h5 Figura 1.
-          |    Relación entre espécimen, habitad e información asociada
+          |    Relación entre espécimen, hábitat e información asociada
         figure.mb-0(data-aos="flip-left")
           img(src='@/assets/curso/tema1/img_25.svg', class="img-fluid d-none d-lg-block", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica. ").mb-0
           img(src='@/assets/curso/tema1/img_26.svg', class="img-fluid d-block d-lg-none", alt="La figura presenta un esquema circular que ilustra la relación entre los especímenes biológicos, su entorno natural y la información asociada a su recolección. Está organizada en ocho etapas conectadas mediante flechas que indican una secuencia ordenada. Cada sección contiene un número, una ilustración y una breve descripción que facilita la comprensión del proceso. En el centro se encuentra el tema principal, mientras que los colores diferenciados permiten identificar cada etapa. En conjunto, destaca la importancia de documentar y conservar adecuadamente la información biológica. ").mb-0
